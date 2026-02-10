@@ -1,0 +1,17 @@
+{
+  "A": {
+    "final_removed": 940388.5442,
+    "peak_day": 52,
+    "peak_infected": 154674.3905
+  },
+  "B": {
+    "beta_hat": 0.28,
+    "gamma_hat": 0.08,
+    "rmse": 1.2584
+  },
+  "C": {
+    "R0": 3.5,
+    "meets_target": true,
+    "peak_reduction_fraction": 0.4852
+  }
+}

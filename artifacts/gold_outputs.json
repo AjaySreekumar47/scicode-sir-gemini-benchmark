@@ -1,0 +1,17 @@
+{
+  "GOLD_A": {
+    "final_removed": 940516.1358673377,
+    "peak_day": 38,
+    "peak_infected": 300622.65257793793
+  },
+  "GOLD_B": {
+    "beta_hat": 0.32,
+    "gamma_hat": 0.11200000000000002,
+    "rmse": 2525.6316267315897
+  },
+  "GOLD_C": {
+    "R0": 2.8571428571428568,
+    "meets_target": false,
+    "peak_reduction_fraction": 0.21352220344593908
+  }
+}

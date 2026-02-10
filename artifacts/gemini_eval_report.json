@@ -1,0 +1,81 @@
+{
+  "model": "models/gemini-2.5-flash",
+  "notes": [],
+  "passed_schema": true,
+  "subtask_results": {
+    "A": {
+      "benchmark_pass": false,
+      "errors": {
+        "final_removed_abs": 58483.864132662304,
+        "peak_day_abs": 22,
+        "peak_infected_abs": 100622.6525779379
+      },
+      "gemini": {
+        "final_removed": 999000.0,
+        "peak_day": 60,
+        "peak_infected": 200000.00000000003
+      },
+      "gold": {
+        "final_removed": 940516.1358673377,
+        "peak_day": 38,
+        "peak_infected": 300622.65257793793
+      },
+      "schema_pass": true,
+      "thresholds": {
+        "final_removed_abs": 100000.0,
+        "peak_day_abs": 3,
+        "peak_infected_abs": 100000.0
+      }
+    },
+    "B": {
+      "benchmark_pass": false,
+      "errors": {
+        "beta_abs": 0.06999999999999995,
+        "gamma_abs": 0.009999999999999981
+      },
+      "gemini": {
+        "beta_hat": 0.25000000000000006,
+        "gamma_hat": 0.10000000000000002,
+        "rmse": 499.99999999999994
+      },
+      "gold": {
+        "beta_hat": 0.32,
+        "gamma_hat": 0.11200000000000002,
+        "rmse": 2525.6316267315897
+      },
+      "schema_pass": true,
+      "thresholds": {
+        "beta_abs": 0.05,
+        "gamma_abs": 0.03
+      },
+      "true_params": {
+        "beta_true": 0.32,
+        "gamma_true": 0.11
+      }
+    },
+    "C": {
+      "benchmark_pass": false,
+      "errors": {
+        "R0_abs": 0.35714285714285676,
+        "meets_target_match": false,
+        "peak_reduction_abs": 0.186477796554061
+      },
+      "gemini": {
+        "R0": 2.5,
+        "meets_target": true,
+        "peak_reduction_fraction": 0.4000000000000001
+      },
+      "gold": {
+        "R0": 2.8571428571428568,
+        "meets_target": false,
+        "peak_reduction_fraction": 0.21352220344593908
+      },
+      "schema_pass": true,
+      "thresholds": {
+        "R0_abs": 0.2,
+        "meets_target_match": true,
+        "peak_reduction_abs": 0.1
+      }
+    }
+  }
+}
